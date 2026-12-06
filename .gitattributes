@@ -1,0 +1,2 @@
+# Templates HTML não contam na linguagem do repositório (o projeto é Python)
+*.html linguist-detectable=false
